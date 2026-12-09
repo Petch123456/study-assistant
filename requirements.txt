@@ -1,0 +1,5 @@
+streamlit>=1.40
+pypdf
+numpy
+pandas
+google-genai
